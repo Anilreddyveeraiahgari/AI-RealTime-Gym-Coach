@@ -22,9 +22,9 @@ class VideoProcessorClass(VideoProcessorBase):
         self._exercise_type = "Squats"
 
         model_path = str(
-    Path(__file__).resolve().parents[2]
-    / "ml_models"
-    / "pose_landmarker_full.task"
+             Path(__file__).resolve().parents[2]
+             / "ml_models"
+             / "pose_landmarker_full.task"
         )
         base_option = python.BaseOptions(model_asset_path=model_path)
 
