@@ -1,2 +1,7 @@
-# AI-RealTime-Gym-Coach
-Real-time AI Gym Coach using Python, MediaPipe, Streamlit, Computer Vision, Groq LLMs, and Text-to-Speech for exercise tracking, posture analysis, and personalized voice feedback.
+## Project Documentation
+
+For a detailed explanation of the technologies,
+dependencies, architecture, implementation,
+deployment, and security considerations:
+
+[Download Project Explanation (PDF)](docs/AI_RealTime_Gym_Coach_Project_Explanation.pdf)
